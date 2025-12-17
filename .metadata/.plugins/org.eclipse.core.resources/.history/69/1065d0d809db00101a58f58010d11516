@@ -1,0 +1,8 @@
+package com.example.demo;
+
+public enum Edes {
+	programmer,
+	manager,
+	tester
+
+}
